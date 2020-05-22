@@ -9,5 +9,5 @@ might experience larger changes in the near future
 ## This plugin
 This plugin should provide:
 1. the cmake file collecting all the unit tests and merging them into one executable
-2. the unit tests for ugcore
-3. An executable to run lua tests
+2. the unit tests for ugcore **currently not**
+3. An executable to run lua tests **currently not**
