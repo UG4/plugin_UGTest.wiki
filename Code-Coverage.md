@@ -9,7 +9,6 @@ Minimal example `gcovr -r $UG4_ROOT `
 + -v verbose
 + -o <file> set ouputfile
 + -r <dir> set root directory
-
 + -f <filter> include only file matching filter
 + -e <filter> exlude files matchin filter
 + --exclude-directory exlude all file in directories matching filter
@@ -23,5 +22,6 @@ The xml output version of gcovr is readable by the jenkins plugin Cobertura.
 `gcovr -v --gcov-executable "llvm-cov gcov" -x -o "coveragereport_${JOB_NAME}_${BUILD_NUMBER}.xml" -r $WORKSPACE $WORKSPACE/build`
 
 is the current command in use.
+
 usage in gitlab ci:
 `gcovr --xml -o gcovr.xml -r ${UG4_ROOT}`
