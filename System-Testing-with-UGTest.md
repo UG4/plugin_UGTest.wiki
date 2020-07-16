@@ -1,5 +1,3 @@
-## System Testing with UGTest
-is currently probably not working. but one might as well try. So:
 # Only here to be somewhere
 
 As far as i know, xml should look a little like:
